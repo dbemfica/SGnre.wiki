@@ -7,3 +7,4 @@ Por enquanto só é possível fazer os XMLs para alguns estados. Pode ver a list
 ## Estados atendidos
 
 * (SC) Santa Catarina
+* (PR) Paraná
